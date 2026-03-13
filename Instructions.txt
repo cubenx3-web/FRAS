@@ -1,0 +1,5 @@
+STEP 1: Download the latest version of python.
+
+STEP 2: Click on the "Requiment_installer.exe" to install the necessary modules
+
+STEP 3: Finally Click on "FRAS.exe" to Launch the program.
